@@ -1,3 +1,5 @@
+> **Legacy repository.** This is the archived PatentForge Cloud (self-hosted web application) repository. It is preserved as historical reference and is read-only. Active development has moved to [scottconverse/patentforge](https://github.com/scottconverse/patentforge), which combines local (Ollama + Gemma 4, fully offline) and cloud (Anthropic Claude API) modes in one cross-platform desktop app. The download links and `git clone` instructions below point to the active `patentforge` repository; the last release in this repository is v1.0.0.
+
 # PatentForge
 
 **AI-powered patent landscape research tool for inventors.**
