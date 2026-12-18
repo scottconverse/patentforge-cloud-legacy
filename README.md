@@ -43,9 +43,9 @@ The easiest way to get started is to download the installer for your platform:
 
 | Platform | Download | Notes |
 |----------|----------|-------|
-| **Windows** | [PatentForge-1.0.0-Setup.exe](https://github.com/scottconverse/patentforge/releases/latest/download/PatentForge-1.0.0-Setup.exe) | Inno Setup installer (~100 MB) |
-| **Mac (Beta)** | [PatentForge-1.0.0.dmg](https://github.com/scottconverse/patentforge/releases/latest/download/PatentForge-1.0.0.dmg) | Drag to Applications (~100 MB) |
-| **Linux (Beta)** | [PatentForge-1.0.0.AppImage](https://github.com/scottconverse/patentforge/releases/latest/download/PatentForge-1.0.0.AppImage) | chmod +x and run (~120 MB) |
+| **Windows** | [Windows installer, see Releases](https://github.com/scottconverse/patentforge/releases) | Inno Setup installer (~100 MB) |
+| **Mac (Beta)** | [Mac disk image, see Releases](https://github.com/scottconverse/patentforge/releases) | Drag to Applications (~100 MB) |
+| **Linux (Beta)** | [Linux AppImage, see Releases](https://github.com/scottconverse/patentforge/releases) | chmod +x and run (~120 MB) |
 
 The installer bundles everything — no Node.js, Python, or git required. On first launch, the system tray icon appears and your browser opens to the setup wizard, which walks you through entering your Anthropic API key.
 
